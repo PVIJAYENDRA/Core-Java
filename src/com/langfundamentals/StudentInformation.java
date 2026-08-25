@@ -7,7 +7,7 @@ public class StudentInformation {
 	int hindiMarks;
 	int englishMarks;
 	int totalMarks;
-	int percentage;
+	float percentage;
 	
 	static String collegeName = "KLU";
 	void calTotal() {
@@ -16,7 +16,7 @@ public class StudentInformation {
 	}
 	
 	void percentage() {
-		percentage = (totalMarks / 300) * 100;
+		percentage = (totalMarks  * 100) / 300;
 		
 	}
 	
