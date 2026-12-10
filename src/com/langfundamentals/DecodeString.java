@@ -16,6 +16,8 @@ public class DecodeString  {
     	String result = decodeString(s);
         System.out.println("Encode Input : "+ s);
         System.out.println("Decoded Output: " + result);
+        
+        sc.close();
     }
 	
 	

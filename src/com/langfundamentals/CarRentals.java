@@ -15,7 +15,8 @@ public class CarRentals {
 		System.out.println("Fixed Insurance Amount    : " + fixedInsurance());
 
 		System.out.println("Total Cost : " + totalRent(days));
-
+		
+		sc.close();
 	}
 
 	String companyName() {
